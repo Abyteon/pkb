@@ -1,0 +1,47 @@
+[
+  {
+    "fb_id": "fb_20250823_0009",
+    "raw_text": "动力很强，加速很快。",
+    "summary": "表扬动力性能强劲。",
+    "channel": "NSS Survey",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0010",
+    "raw_text": "起步有点肉，感觉动力不太够用。",
+    "summary": "认为动力偏弱，起步响应慢。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0011",
+    "raw_text": "电机响应真的很快，踩下去立马就有力。",
+    "summary": "赞扬电机响应速度快。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0012",
+    "raw_text": "运动模式下动力很暴躁，很过瘾。",
+    "summary": "对运动模式的动力表现满意。",
+    "channel": "App Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0013",
+    "raw_text": "高速超车还是有点费劲，动力储备不足。",
+    "summary": "反映高速动力储备不够。",
+    "channel": "Customer Service",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  }
+]

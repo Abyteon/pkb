@@ -1,0 +1,38 @@
+[
+  {
+    "fb_id": "fb_20250823_0018",
+    "raw_text": "车内很安静，隔音效果不错。",
+    "summary": "称赞静音隔音效果。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0019",
+    "raw_text": "高速时风噪有点明显。",
+    "summary": "反映高速噪音问题。",
+    "channel": "Customer Service",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0020",
+    "raw_text": "跑120码还是很安静的。",
+    "summary": "赞扬高速静音表现。",
+    "channel": "Forum Discussion",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0021",
+    "raw_text": "电机很安静，启动完全没声音。",
+    "summary": "称赞电机静音表现。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  }
+]

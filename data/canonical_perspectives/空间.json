@@ -1,0 +1,97 @@
+[
+  {
+    "insight_id": "SPACE_001",
+    "aspect": "空间",
+    "insight": "空间宽敞",
+    "description": "用户对车内空间表示满意，座椅舒适、储物充足。",
+    "examples": [
+      "空间很大，坐着舒服",
+      "后排腿部空间宽敞",
+      "储物空间足够用"
+    ],
+    "keywords": [
+      "空间大",
+      "宽敞",
+      "舒适",
+      "座椅舒适"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SPACE_002",
+    "aspect": "空间",
+    "insight": "空间紧凑",
+    "description": "用户认为车内空间偏小，不够宽敞。",
+    "examples": [
+      "空间有点小",
+      "后排坐三个人比较挤",
+      "头部空间不够"
+    ],
+    "keywords": [
+      "空间小",
+      "紧凑",
+      "挤",
+      "不够用"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SPACE_003",
+    "aspect": "空间",
+    "insight": "储物空间充足",
+    "description": "用户对车内储物空间的设计和容量表示满意。",
+    "examples": [
+      "储物格很多",
+      "后备箱够大",
+      "中控台储物很实用"
+    ],
+    "keywords": [
+      "储物",
+      "后备箱",
+      "储物格",
+      "实用"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SPACE_004",
+    "aspect": "空间",
+    "insight": "储物空间不足",
+    "description": "用户认为车内储物空间设计不合理或容量不够。",
+    "examples": [
+      "储物格太少",
+      "后备箱空间小",
+      "没地方放东西"
+    ],
+    "keywords": [
+      "储物少",
+      "后备箱小",
+      "不够放",
+      "设计不合理"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SPACE_005",
+    "aspect": "空间",
+    "insight": "座椅空间合适",
+    "description": "用户对座椅的空间布局和舒适度表示认可。",
+    "examples": [
+      "座椅调节范围大",
+      "前排空间很好",
+      "驾驶位置很舒服"
+    ],
+    "keywords": [
+      "座椅",
+      "调节",
+      "舒适",
+      "合适"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

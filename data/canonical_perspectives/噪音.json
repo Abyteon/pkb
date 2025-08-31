@@ -1,0 +1,78 @@
+[
+  {
+    "insight_id": "NOISE_001",
+    "aspect": "噪音",
+    "insight": "静音效果好",
+    "description": "用户对车辆的静音效果表示满意，认为很安静。",
+    "examples": [
+      "车内很安静",
+      "隔音不错",
+      "静音效果好"
+    ],
+    "keywords": [
+      "安静",
+      "隔音",
+      "静音",
+      "无噪音"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "NOISE_002",
+    "aspect": "噪音",
+    "insight": "噪音明显",
+    "description": "用户认为车辆噪音较大，影响驾驶体验。",
+    "examples": [
+      "噪音有点大",
+      "隔音一般",
+      "风噪明显"
+    ],
+    "keywords": [
+      "噪音大",
+      "隔音差",
+      "风噪",
+      "胎噪"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "NOISE_003",
+    "aspect": "噪音",
+    "insight": "高速静音好",
+    "description": "用户对高速行驶时的静音效果表示认可。",
+    "examples": [
+      "高速很安静",
+      "风噪控制好",
+      "120码还是很静"
+    ],
+    "keywords": [
+      "高速",
+      "风噪控制",
+      "静音",
+      "安静"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "NOISE_004",
+    "aspect": "噪音",
+    "insight": "电机静音",
+    "description": "用户对电动车电机的静音表现满意。",
+    "examples": [
+      "电机很安静",
+      "没有发动机噪音",
+      "启动无声"
+    ],
+    "keywords": [
+      "电机",
+      "无声",
+      "静音",
+      "电动"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

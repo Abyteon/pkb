@@ -1,0 +1,74 @@
+[
+  {
+    "insight_id": "FUEL_001",
+    "aspect": "油耗",
+    "insight": "油耗经济",
+    "description": "用户对车辆油耗表现满意，认为很省油。",
+    "examples": [
+      "很省油",
+      "油耗不高",
+      "续航里程长"
+    ],
+    "keywords": [
+      "省油",
+      "经济",
+      "油耗低"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "FUEL_002",
+    "aspect": "油耗",
+    "insight": "油耗偏高",
+    "description": "用户认为车辆油耗偏高，不够经济。",
+    "examples": [
+      "油耗有点高",
+      "比较费油",
+      "续航不理想"
+    ],
+    "keywords": [
+      "费油",
+      "油耗高",
+      "不经济"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "FUEL_003",
+    "aspect": "油耗",
+    "insight": "续航里程满意",
+    "description": "用户对车辆的续航里程表现满意。",
+    "examples": [
+      "续航够用",
+      "跑得挺远",
+      "里程表现好"
+    ],
+    "keywords": [
+      "续航",
+      "里程",
+      "够用"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "FUEL_004",
+    "aspect": "油耗",
+    "insight": "节能模式有效",
+    "description": "用户认为节能模式确实能降低油耗。",
+    "examples": [
+      "节能模式很省",
+      "ECO模式效果好",
+      "能耗控制不错"
+    ],
+    "keywords": [
+      "节能模式",
+      "ECO",
+      "省电"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

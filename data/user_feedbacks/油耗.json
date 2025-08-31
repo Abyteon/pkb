@@ -1,0 +1,47 @@
+[
+  {
+    "fb_id": "fb_20250823_0026",
+    "raw_text": "这车挺省油的，油耗控制得不错。",
+    "summary": "称赞车辆油耗经济性好。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0027",
+    "raw_text": "感觉油耗有点高，不太经济。",
+    "summary": "抱怨油耗偏高，经济性差。",
+    "channel": "Customer Service",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0028",
+    "raw_text": "续航里程还可以，一次充电能跑很远。",
+    "summary": "对续航里程表现满意。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0029",
+    "raw_text": "ECO模式确实省电，续航明显增加。",
+    "summary": "认为节能模式效果明显。",
+    "channel": "App Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0030",
+    "raw_text": "市区开车比较费电，油耗偏高。",
+    "summary": "反映市区驾驶油耗高。",
+    "channel": "NSS Survey",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  }
+]

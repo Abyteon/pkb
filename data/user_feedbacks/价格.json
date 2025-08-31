@@ -1,0 +1,38 @@
+[
+  {
+    "fb_id": "fb_20250823_0001",
+    "raw_text": "这个价位配置挺丰富的，性价比不错。",
+    "summary": "认为价格配置性价比高。",
+    "channel": "Purchase Decision",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0002",
+    "raw_text": "感觉有点贵，超出了我的预算。",
+    "summary": "认为价格偏高超预算。",
+    "channel": "Sales Consultation",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0003",
+    "raw_text": "这个配置对得起这个价格，很值。",
+    "summary": "认为配置与价格匹配。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0004",
+    "raw_text": "现在的优惠政策挺好的，补贴不少。",
+    "summary": "对优惠政策表示满意。",
+    "channel": "Dealer Feedback",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  }
+]

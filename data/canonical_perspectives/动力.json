@@ -1,0 +1,77 @@
+[
+  {
+    "insight_id": "POWER_001",
+    "aspect": "动力",
+    "insight": "动力强劲",
+    "description": "用户对车辆动力性能满意，加速顺畅、提速快。",
+    "examples": [
+      "加速很快",
+      "动力非常强",
+      "起步很快"
+    ],
+    "keywords": [
+      "动力强",
+      "加速快",
+      "提速顺畅"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "POWER_002",
+    "aspect": "动力",
+    "insight": "动力不足",
+    "description": "用户认为车辆动力偏弱，加速缓慢或爬坡乏力。",
+    "examples": [
+      "起步有点肉",
+      "高速超车费劲",
+      "爬坡动力不够"
+    ],
+    "keywords": [
+      "动力弱",
+      "加速慢",
+      "起步肉",
+      "爬坡难"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "POWER_003",
+    "aspect": "动力",
+    "insight": "电机响应快",
+    "description": "用户对电动车即时响应的特性表示满意。",
+    "examples": [
+      "电机响应很快",
+      "起步无延迟",
+      "踩下去就有力"
+    ],
+    "keywords": [
+      "响应快",
+      "即时",
+      "无延迟",
+      "电机"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "POWER_004",
+    "aspect": "动力",
+    "insight": "驾驶模式丰富",
+    "description": "用户认为车辆提供的驾驶模式选择多样且实用。",
+    "examples": [
+      "运动模式很爽",
+      "节能模式很省电",
+      "模式切换方便"
+    ],
+    "keywords": [
+      "驾驶模式",
+      "运动模式",
+      "节能模式",
+      "切换"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

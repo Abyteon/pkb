@@ -1,0 +1,38 @@
+[
+  {
+    "fb_id": "fb_20250823_0005",
+    "raw_text": "内饰做工很精致，质感不错。",
+    "summary": "称赞内饰做工和质感。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0006",
+    "raw_text": "内饰塑料感有点强，做工一般。",
+    "summary": "认为内饰做工粗糙。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0007",
+    "raw_text": "大屏很棒，科技感很强。",
+    "summary": "赞扬内饰科技配置。",
+    "channel": "App Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0008",
+    "raw_text": "座椅包裹性很好，坐着很舒服。",
+    "summary": "对座椅舒适度满意。",
+    "channel": "Customer Feedback",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  }
+]

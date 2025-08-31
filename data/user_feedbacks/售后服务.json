@@ -1,0 +1,38 @@
+[
+  {
+    "fb_id": "fb_20250823_0014",
+    "raw_text": "4S店服务态度很好，很专业。",
+    "summary": "称赞售后服务态度。",
+    "channel": "Service Experience",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0015",
+    "raw_text": "维修很快，效率挺高的。",
+    "summary": "认可维修效率。",
+    "channel": "Service Experience",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0016",
+    "raw_text": "服务网点挺多的，很方便。",
+    "summary": "对服务网点布局满意。",
+    "channel": "Customer Survey",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0017",
+    "raw_text": "服务态度一般，问题解决得不太好。",
+    "summary": "对服务质量不满意。",
+    "channel": "Complaint",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  }
+]

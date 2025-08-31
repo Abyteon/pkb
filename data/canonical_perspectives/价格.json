@@ -1,0 +1,78 @@
+[
+  {
+    "insight_id": "PRICE_001",
+    "aspect": "价格",
+    "insight": "性价比高",
+    "description": "用户认为车辆价格合理，性价比很高。",
+    "examples": [
+      "性价比不错",
+      "价格合理",
+      "配置丰富价格便宜"
+    ],
+    "keywords": [
+      "性价比",
+      "合理",
+      "便宜",
+      "值得"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "PRICE_002",
+    "aspect": "价格",
+    "insight": "价格偏贵",
+    "description": "用户认为车辆价格偏高，超出预期。",
+    "examples": [
+      "有点贵",
+      "价格偏高",
+      "超出预算"
+    ],
+    "keywords": [
+      "贵",
+      "偏高",
+      "超预算",
+      "不值"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "PRICE_003",
+    "aspect": "价格",
+    "insight": "配置价格匹配",
+    "description": "用户认为车辆配置与价格匹配度高。",
+    "examples": [
+      "配置对得起这个价",
+      "价格配置均衡",
+      "物有所值"
+    ],
+    "keywords": [
+      "配置",
+      "匹配",
+      "物有所值",
+      "均衡"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "PRICE_004",
+    "aspect": "价格",
+    "insight": "优惠政策好",
+    "description": "用户对厂家或经销商的优惠政策表示满意。",
+    "examples": [
+      "优惠力度大",
+      "促销活动不错",
+      "补贴政策好"
+    ],
+    "keywords": [
+      "优惠",
+      "促销",
+      "补贴",
+      "活动"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

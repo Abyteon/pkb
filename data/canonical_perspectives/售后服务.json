@@ -1,0 +1,78 @@
+[
+  {
+    "insight_id": "SERVICE_001",
+    "aspect": "售后服务",
+    "insight": "服务态度好",
+    "description": "用户对售后服务人员的态度表示满意。",
+    "examples": [
+      "服务态度很好",
+      "工作人员很专业",
+      "接待热情"
+    ],
+    "keywords": [
+      "态度好",
+      "专业",
+      "热情",
+      "满意"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SERVICE_002",
+    "aspect": "售后服务",
+    "insight": "维修效率高",
+    "description": "用户对维修服务的效率表示认可。",
+    "examples": [
+      "维修很快",
+      "效率很高",
+      "不用等太久"
+    ],
+    "keywords": [
+      "效率高",
+      "快速",
+      "及时",
+      "方便"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SERVICE_003",
+    "aspect": "售后服务",
+    "insight": "服务网点多",
+    "description": "用户认为售后服务网点分布合理，方便维修。",
+    "examples": [
+      "网点很多",
+      "就近有服务站",
+      "很方便"
+    ],
+    "keywords": [
+      "网点多",
+      "方便",
+      "就近",
+      "覆盖"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "SERVICE_004",
+    "aspect": "售后服务",
+    "insight": "服务质量差",
+    "description": "用户对售后服务质量不满意。",
+    "examples": [
+      "服务态度差",
+      "维修慢",
+      "问题解决不了"
+    ],
+    "keywords": [
+      "态度差",
+      "慢",
+      "质量差",
+      "不满意"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  }
+]

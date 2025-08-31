@@ -1,0 +1,38 @@
+[
+  {
+    "fb_id": "fb_20250823_0022",
+    "raw_text": "外观设计很时尚，颜值很高。",
+    "summary": "称赞外观时尚美观。",
+    "channel": "Social Media",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0023",
+    "raw_text": "外观没什么特色，比较普通。",
+    "summary": "认为外观设计平庸。",
+    "channel": "Forum Discussion",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0024",
+    "raw_text": "车身比例很协调，尺寸刚好。",
+    "summary": "对车身尺寸表示满意。",
+    "channel": "Owner Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0025",
+    "raw_text": "LED大灯很亮，晚上照明效果很好。",
+    "summary": "赞扬灯光效果。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  }
+]

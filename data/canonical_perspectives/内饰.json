@@ -1,0 +1,78 @@
+[
+  {
+    "insight_id": "INTERIOR_001",
+    "aspect": "内饰",
+    "insight": "内饰精致",
+    "description": "用户对车辆内饰的设计和做工表示满意。",
+    "examples": [
+      "内饰很精致",
+      "做工不错",
+      "设计感强"
+    ],
+    "keywords": [
+      "精致",
+      "做工好",
+      "设计",
+      "质感"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "INTERIOR_002",
+    "aspect": "内饰",
+    "insight": "内饰粗糙",
+    "description": "用户认为车辆内饰做工粗糙或设计不佳。",
+    "examples": [
+      "内饰有点粗糙",
+      "做工一般",
+      "塑料感强"
+    ],
+    "keywords": [
+      "粗糙",
+      "做工差",
+      "塑料感",
+      "廉价"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "INTERIOR_003",
+    "aspect": "内饰",
+    "insight": "科技感强",
+    "description": "用户对车辆内饰的科技配置和智能化表示认可。",
+    "examples": [
+      "科技感很强",
+      "大屏很棒",
+      "智能化程度高"
+    ],
+    "keywords": [
+      "科技感",
+      "大屏",
+      "智能",
+      "先进"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "INTERIOR_004",
+    "aspect": "内饰",
+    "insight": "座椅舒适",
+    "description": "用户对座椅的舒适度和材质表示满意。",
+    "examples": [
+      "座椅很舒服",
+      "包裹性好",
+      "材质不错"
+    ],
+    "keywords": [
+      "座椅",
+      "舒适",
+      "包裹性",
+      "材质"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

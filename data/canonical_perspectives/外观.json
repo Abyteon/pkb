@@ -1,0 +1,78 @@
+[
+  {
+    "insight_id": "EXTERIOR_001",
+    "aspect": "外观",
+    "insight": "外观时尚",
+    "description": "用户对车辆外观设计表示满意，认为时尚美观。",
+    "examples": [
+      "外观很时尚",
+      "设计很漂亮",
+      "颜值很高"
+    ],
+    "keywords": [
+      "时尚",
+      "漂亮",
+      "颜值",
+      "美观"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "EXTERIOR_002",
+    "aspect": "外观",
+    "insight": "外观平庸",
+    "description": "用户认为车辆外观设计一般，缺乏特色。",
+    "examples": [
+      "外观一般",
+      "没什么特色",
+      "设计平庸"
+    ],
+    "keywords": [
+      "一般",
+      "平庸",
+      "无特色",
+      "普通"
+    ],
+    "sentiment": "负面",
+    "status": "active"
+  },
+  {
+    "insight_id": "EXTERIOR_003",
+    "aspect": "外观",
+    "insight": "车身尺寸合适",
+    "description": "用户对车身的尺寸和比例表示满意。",
+    "examples": [
+      "尺寸刚好",
+      "比例协调",
+      "大小合适"
+    ],
+    "keywords": [
+      "尺寸",
+      "比例",
+      "合适",
+      "协调"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  },
+  {
+    "insight_id": "EXTERIOR_004",
+    "aspect": "外观",
+    "insight": "灯光效果好",
+    "description": "用户对车辆的灯光设计和效果表示认可。",
+    "examples": [
+      "LED灯很亮",
+      "灯光效果不错",
+      "大灯很帅"
+    ],
+    "keywords": [
+      "LED",
+      "灯光",
+      "明亮",
+      "效果"
+    ],
+    "sentiment": "正面",
+    "status": "active"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "fb_id": "fb_20250823_0031",
+    "raw_text": "空间很大，坐着舒服。",
+    "summary": "表扬空间宽敞，舒适性好。",
+    "channel": "NSS Survey",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0032",
+    "raw_text": "后排空间有点紧，坐三个大人会比较挤。",
+    "summary": "反映后排空间不够宽敞。",
+    "channel": "Customer Service",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0033",
+    "raw_text": "储物格设计很贴心，东西都有地方放。",
+    "summary": "赞扬储物空间设计合理。",
+    "channel": "App Review",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0034",
+    "raw_text": "后备箱感觉有点小，放不了多少东西。",
+    "summary": "认为储物空间容量不足。",
+    "channel": "Dealer Feedback",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "负面"
+  },
+  {
+    "fb_id": "fb_20250823_0035",
+    "raw_text": "驾驶位可以调节到很舒服的位置，空间刚好。",
+    "summary": "对驾驶位空间和调节功能满意。",
+    "channel": "Test Drive",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  },
+  {
+    "fb_id": "fb_20250823_0036",
+    "raw_text": "头部空间还行，但是腿部空间确实很宽敞。",
+    "summary": "对腿部空间表示满意，头部空间一般。",
+    "channel": "NSS Survey",
+    "product": "问界M5",
+    "language": "zh",
+    "sentiment_pred": "正面"
+  }
+]
